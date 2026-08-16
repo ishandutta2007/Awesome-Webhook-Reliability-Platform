@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" width="100%" height="100%">
+    <defs>
+        <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#2b5876" />
+            <stop offset="100%" stop-color="#4e4376" />
+            <animate attributeName="x1" values="0%;100%;0%" dur="10s" repeatCount="indefinite" />
+            <animate attributeName="y1" values="0%;100%;0%" dur="15s" repeatCount="indefinite" />
+        </linearGradient>
+    </defs>
+    <rect width="100%" height="100%" fill="url(#grad)" rx="15" />
+    <text x="50%" y="45%" font-family="Arial, sans-serif" font-size="38" font-weight="bold" fill="white" text-anchor="middle">🚀 Awesome Webhook Reliability 🚀</text>
+    <text x="50%" y="70%" font-family="Arial, sans-serif" font-size="20" fill="#e0e0e0" text-anchor="middle">Curated Platforms, Tools, and Repos for Bulletproof Webhooks</text>
+</svg>
