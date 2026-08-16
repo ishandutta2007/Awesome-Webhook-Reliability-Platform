@@ -50,7 +50,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## 💻 Open-Source GitHub Projects
 
-| Project | Description | Stars |
+| Project | Description | Github_Stars |
 | :--- | :--- | :--- |
 | **[Novu](https://github.com/novuhq/novu)** | Open-source notification infrastructure supporting webhook-triggered multi-channel delivery. | [![Stars](https://img.shields.io/github/stars/novuhq/novu?style=social&color=white)](https://github.com/novuhq/novu/stargazers) |
 | **[Hasura GraphQL Engine](https://github.com/hasura/graphql-engine)** | Blazing fast, open source GraphQL server that gives you instant, realtime GraphQL APIs over Postgres, with webhook triggers. | [![Stars](https://img.shields.io/github/stars/hasura/graphql-engine?style=social&color=white)](https://github.com/hasura/graphql-engine/stargazers) |
